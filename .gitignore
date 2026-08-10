@@ -1,0 +1,23 @@
+# React / Node
+frontend/node_modules/
+frontend/dist/
+
+# ASP.NET Core
+backend/bin/
+backend/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS files
+.DS_Store
+Thumbs.db

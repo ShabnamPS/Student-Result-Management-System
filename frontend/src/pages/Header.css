@@ -1,0 +1,4 @@
+/* Header.css */
+.nav-link-hover:hover {
+  color: #0d6efd !important; /* Bootstrap primary blue */
+}
